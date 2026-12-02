@@ -1,0 +1,294 @@
+{
+  "thumbnailPx": 32,
+  "sourcePx": 256,
+  "icons": [
+    {
+      "kind": "imp",
+      "catalog": "imps",
+      "key": "celeiroLocal",
+      "pt": "Celeiro",
+      "en": "Granary",
+      "file": "imp/celeiroLocal.png"
+    },
+    {
+      "kind": "imp",
+      "catalog": "imps",
+      "key": "menir",
+      "pt": "Obelisco",
+      "en": "Obelisk",
+      "file": "imp/menir.png"
+    },
+    {
+      "kind": "imp",
+      "catalog": "imps",
+      "key": "deposito",
+      "pt": "Depósito",
+      "en": "Depot",
+      "file": "imp/deposito.png"
+    },
+    {
+      "kind": "imp",
+      "catalog": "imps",
+      "key": "fazenda",
+      "pt": "Fazenda",
+      "en": "Farm",
+      "file": "imp/fazenda.png"
+    },
+    {
+      "kind": "imp",
+      "catalog": "imps",
+      "key": "pastagem",
+      "pt": "Pastagem",
+      "en": "Pasture",
+      "file": "imp/pastagem.png"
+    },
+    {
+      "kind": "imp",
+      "catalog": "imps",
+      "key": "cais",
+      "pt": "Cais",
+      "en": "Dock",
+      "file": "imp/cais.png"
+    },
+    {
+      "kind": "imp",
+      "catalog": "imps",
+      "key": "extracao",
+      "pt": "Extração de madeira",
+      "en": "Logging site",
+      "file": "imp/extracao.png"
+    },
+    {
+      "kind": "imp",
+      "catalog": "imps",
+      "key": "mina",
+      "pt": "Mina",
+      "en": "Mine",
+      "file": "imp/mina.png"
+    },
+    {
+      "kind": "imp",
+      "catalog": "imps",
+      "key": "palicada",
+      "pt": "Paliçada",
+      "en": "Palisade",
+      "file": "imp/palicada.png"
+    },
+    {
+      "kind": "city",
+      "catalog": "cityB",
+      "key": "canais",
+      "pt": "Canais de irrigação",
+      "en": "Irrigation canals",
+      "file": "city/canais.png"
+    },
+    {
+      "kind": "city",
+      "catalog": "cityB",
+      "key": "celeiro",
+      "pt": "Armazém de grãos",
+      "en": "Grain warehouse",
+      "file": "city/celeiro.png"
+    },
+    {
+      "kind": "city",
+      "catalog": "cityB",
+      "key": "serraria",
+      "pt": "Serraria",
+      "en": "Sawmill",
+      "file": "city/serraria.png"
+    },
+    {
+      "kind": "city",
+      "catalog": "cityB",
+      "key": "forja",
+      "pt": "Forja",
+      "en": "Forge",
+      "file": "city/forja.png"
+    },
+    {
+      "kind": "city",
+      "catalog": "cityB",
+      "key": "fabrica",
+      "pt": "Fábrica",
+      "en": "Factory",
+      "file": "city/fabrica.png"
+    },
+    {
+      "kind": "city",
+      "catalog": "cityB",
+      "key": "estradas",
+      "pt": "Estradas locais",
+      "en": "Local roads",
+      "file": "city/estradas.png"
+    },
+    {
+      "kind": "city",
+      "catalog": "cityB",
+      "key": "porto",
+      "pt": "Porto",
+      "en": "Harbor",
+      "file": "city/porto.png"
+    },
+    {
+      "kind": "city",
+      "catalog": "cityB",
+      "key": "mercado",
+      "pt": "Mercado",
+      "en": "Market",
+      "file": "city/mercado.png"
+    },
+    {
+      "kind": "city",
+      "catalog": "cityB",
+      "key": "muralhas",
+      "pt": "Muralhas",
+      "en": "Walls",
+      "file": "city/muralhas.png"
+    },
+    {
+      "kind": "city",
+      "catalog": "cityB",
+      "key": "quartel",
+      "pt": "Quartel",
+      "en": "Barracks",
+      "file": "city/quartel.png"
+    },
+    {
+      "kind": "city",
+      "catalog": "cityB",
+      "key": "templo",
+      "pt": "Templo",
+      "en": "Temple",
+      "file": "city/templo.png"
+    },
+    {
+      "kind": "city",
+      "catalog": "cityB",
+      "key": "biblioteca",
+      "pt": "Biblioteca",
+      "en": "Library",
+      "file": "city/biblioteca.png"
+    },
+    {
+      "kind": "city",
+      "catalog": "cityB",
+      "key": "armazem",
+      "pt": "Armazém de materiais",
+      "en": "Materials warehouse",
+      "file": "city/armazem.png"
+    },
+    {
+      "kind": "prov",
+      "catalog": "provB",
+      "key": "estradasReg",
+      "pt": "Estradas regionais",
+      "en": "Regional roads",
+      "file": "prov/estradasReg.png"
+    },
+    {
+      "kind": "prov",
+      "catalog": "provB",
+      "key": "distrito",
+      "pt": "Distrito industrial",
+      "en": "Industrial district",
+      "file": "prov/distrito.png"
+    },
+    {
+      "kind": "prov",
+      "catalog": "provB",
+      "key": "admReg",
+      "pt": "Administração regional",
+      "en": "Regional administration",
+      "file": "prov/admReg.png"
+    },
+    {
+      "kind": "prov",
+      "catalog": "provB",
+      "key": "portosReg",
+      "pt": "Portos regionais",
+      "en": "Regional Harbors",
+      "file": "prov/portosReg.png"
+    },
+    {
+      "kind": "prov",
+      "catalog": "provB",
+      "key": "guarnicao",
+      "pt": "Guarnição",
+      "en": "Garrison",
+      "file": "prov/guarnicao.png"
+    },
+    {
+      "kind": "prov",
+      "catalog": "provB",
+      "key": "circulo",
+      "pt": "Círculo de pedras",
+      "en": "Stone Circle",
+      "file": "prov/circulo.png"
+    },
+    {
+      "kind": "prov",
+      "catalog": "provB",
+      "key": "depReg",
+      "pt": "Depósito regional",
+      "en": "Regional depot",
+      "file": "prov/depReg.png"
+    },
+    {
+      "kind": "prov",
+      "catalog": "provB",
+      "key": "fortificacao",
+      "pt": "Fortificação",
+      "en": "Fortification",
+      "file": "prov/fortificacao.png"
+    },
+    {
+      "kind": "project",
+      "catalog": "PROJECT_PACK",
+      "key": "biblioteca",
+      "pt": "Grande Biblioteca",
+      "en": "Great Library",
+      "file": "project/biblioteca.png"
+    },
+    {
+      "kind": "project",
+      "catalog": "PROJECT_PACK",
+      "key": "jardins",
+      "pt": "Jardins Suspensos",
+      "en": "Hanging Gardens",
+      "file": "project/jardins.png"
+    },
+    {
+      "kind": "project",
+      "catalog": "PROJECT_PACK",
+      "key": "farol",
+      "pt": "Grande Farol",
+      "en": "Great Lighthouse",
+      "file": "project/farol.png"
+    },
+    {
+      "kind": "project",
+      "catalog": "PROJECT_PACK",
+      "key": "imperial",
+      "pt": "Estrada Imperial",
+      "en": "Imperial Road",
+      "file": "project/imperial.png"
+    },
+    {
+      "kind": "project",
+      "catalog": "PROJECT_PACK",
+      "key": "piramides",
+      "pt": "Pirâmides",
+      "en": "Pyramids",
+      "file": "project/piramides.png"
+    },
+    {
+      "kind": "project",
+      "catalog": "PROJECT_PACK",
+      "key": "grandeTemplo",
+      "pt": "Grande Templo",
+      "en": "Great Temple",
+      "file": "project/grandeTemplo.png"
+    }
+  ]
+}
